@@ -27,7 +27,7 @@ Eg:
 
 ![](http://image.prntscr.com/image/40683f79301d469688aa9694afce41d4.png)
 
-Check this post for **sizecode** https://github.com/magebay99/pdp2016/wiki/Import-default-print-size-list 
+Check this post for **sizecode** https://github.com/magebay99/magento2-product-designer-tools/wiki/Import-Default-Size-List
 
 ### 4) Average cost per square unit
 
